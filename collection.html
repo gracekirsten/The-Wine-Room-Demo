@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Collection | The Wine Room</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body data-page="collection">
+
+<main id="main">
+  <div data-coll-live>
+    <!-- Collection header (Poetry layout): breadcrumb, centred title + description -->
+    <section class="container coll-head">
+      <nav class="crumbs" aria-label="Breadcrumb" data-crumbs></nav>
+      <div class="coll-head__intro">
+        <h1 class="h1" data-coll-title>Wine fridges</h1>
+        <p data-coll-text></p>
+      </div>
+      <nav class="subnav" data-subs aria-label="Collections"></nav>
+    </section>
+
+    <div class="toolbar">
+      <div class="container">
+        <div class="toolbar__inner">
+          <span class="toolbar__count" data-count></span>
+          <div class="toolbar__right">
+            <div class="sort"><label for="sort">Sort</label>
+              <select id="sort" data-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="az">Alphabetical</option></select></div>
+            <button class="toolbar__btn" data-open-filters>Filter <span data-filter-count></span><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <section class="container" style="padding-bottom:var(--section)">
+      <div class="active-filters" data-active></div>
+      <div class="grid" data-grid data-cols="4"></div>
+      <div class="load-more" data-load-more><p data-lm-text></p><button class="btn btn--outline">Load more</button></div>
+    </section>
+
+    <section class="panel panel--stone">
+      <div class="panel__media"><img src="assets/img/climatecontrol4.jpg" alt="Glass-fronted wine room with climate control" loading="lazy"></div>
+      <div class="panel__body reveal">
+        <h2 class="h2">Planning a full cellar?</h2>
+        <p>When a cabinet isn&rsquo;t enough, our design team plans complete climate-controlled cellars, from the cooling unit to the glazing and insulation, in Cape Town and Johannesburg.</p>
+        <a class="btn btn--outline" href="#">Explore wine cellars</a>
+      </div>
+    </section>
+  </div>
+
+  <section data-coll-soon hidden></section>
+
+  <aside class="drawer drawer--right" id="drawer-filters" aria-label="Filters" aria-hidden="true">
+    <div class="drawer__head"><span class="drawer__title">Filter</span><button class="icon-btn" data-close aria-label="Close filters"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+    <div class="drawer__body" data-filters></div>
+    <div class="drawer__foot"><button class="btn btn--block" data-apply-filters>View results</button></div>
+  </aside>
+</main>
+
+<script src="assets/js/theme.js"></script>
+</body>
+</html>
