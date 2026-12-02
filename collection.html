@@ -3,64 +3,219 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Collection | The Wine Room</title>
+  <title>Accessories — The Wine Room</title>
+  <meta name="description" content="Premium crystal stemware, decanters, imported wine accessories and wine gift sets from The Wine Room.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Lato:wght@300;400&family=Playfair:ital,opsz,wght@0,5..1200,300;1,5..1200,300&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body data-page="collection">
+<body data-page="shop" data-nl-line="Sign up for new arrivals, special offers and the day our wine shop opens.">
+  <div id="site-header"></div>
 
-<main id="main">
-  <div data-coll-live>
-    <!-- Collection header (Poetry layout): breadcrumb, centred title + description -->
-    <section class="container coll-head">
-      <nav class="crumbs" aria-label="Breadcrumb" data-crumbs></nav>
-      <div class="coll-head__intro">
-        <h1 class="h1" data-coll-title>Wine fridges</h1>
-        <p data-coll-text></p>
-      </div>
-      <nav class="subnav" data-subs aria-label="Collections"></nav>
-    </section>
+  <main class="sp cl">
+    <div class="pd-wrap">
+      <nav aria-label="Breadcrumb">
+        <ol class="pd-crumbs">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="shop.html">Shop</a></li>
+          <li><span aria-current="page">Accessories</span></li>
+        </ol>
+      </nav>
 
-    <div class="toolbar">
-      <div class="container">
-        <div class="toolbar__inner">
-          <span class="toolbar__count" data-count></span>
-          <div class="toolbar__right">
-            <div class="sort"><label for="sort">Sort</label>
-              <select id="sort" data-sort><option value="featured">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="az">Alphabetical</option></select></div>
-            <button class="toolbar__btn" data-open-filters>Filter <span data-filter-count></span><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg></button>
-          </div>
+      <header class="cl-head">
+        <h1 class="cl-title">Accessories</h1>
+        <p>Premium crystal stemware, decanters, imported wine accessories and wine gift sets, chosen by our team.</p>
+        <ul class="cl-subcats" aria-label="Accessory categories">
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Stemware</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Decanters</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Corkscrews &amp; openers</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Preservation &amp; stoppers</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Pourers &amp; aerators</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Wine bags</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Cleaning supplies</span></li>
+        </ul>
+      </header>
+
+      <div class="cl-toolbar">
+        <p class="cl-count" aria-live="polite">9 products</p>
+        <div class="cl-tools">
+          <label class="cl-sort"><span>Sort</span>
+            <select id="cl-sort-select">
+              <option value="featured">Featured</option>
+              <option value="featured">Best selling</option>
+              <option value="asc">Price, low to high</option>
+              <option value="desc">Price, high to low</option>
+              <option value="featured">Newest</option>
+            </select>
+          </label>
+          <button class="cl-filter" type="button" aria-controls="filter-drawer" aria-expanded="false">Filter <span class="cl-filter-n"></span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h10M18 8h2M4 16h2M10 16h10"/><circle cx="16" cy="8" r="2"/><circle cx="8" cy="16" r="2"/></svg>
+          </button>
         </div>
+      </div>
+
+      <div class="sp-grid cl-grid">
+          <article class="sp-card" data-brand="Riedel" data-cat="Stemware" data-price="1495">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-sommelier-bordeaux-grand-cru.jpg" alt="Riedel Sommelier Bordeaux Grand Cru glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Sommelier Bordeaux Grand Cru</a>
+            <p class="sp-card-price">R 1 495</p>
+          </article>
+          <article class="sp-card" data-brand="L’Atelier du Vin" data-cat="Corkscrews & openers" data-price="3995">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/latelier-oeno-motion.jpg" alt="L’Atelier du Vin Oeno Motion lever corkscrew" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">L’Atelier du Vin Oeno Motion Wood &amp; Black Vertical Lever Corkscrew</a>
+            <p class="sp-card-price">R 3 995</p>
+          </article>
+          <article class="sp-card" data-brand="Coravin" data-cat="Preservation & stoppers" data-price="2249">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/coravin-sparkling-stoppers.jpg" alt="Two Coravin Sparkling stoppers" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Coravin Sparkling Stoppers, 2 Pack</a>
+            <p class="sp-card-price">R 2 249</p>
+          </article>
+          <article class="sp-card" data-brand="Riedel" data-cat="Stemware" data-price="949">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-extreme-champagne.jpg" alt="Riedel Extreme Champagne glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Extreme Champagne</a>
+            <p class="sp-card-price">R 949 – R 3 319</p>
+          </article>
+          <aside class="cl-advice">
+            <div class="cl-advice-media"><img src="assets/shop/advice-tile.jpg" alt="Two guests looking at a backlit wall of wine bottles in the showroom" loading="lazy"></div>
+            <div class="cl-advice-text">
+              <h2>Need some advice?</h2>
+              <p>Tell us what you pour and how you serve it, and our team will recommend the right glass, opener or preservation system.</p>
+              <a class="sp-viewall" href="mailto:shop@thewineroom.co.za">Ask our team</a>
+            </div>
+          </aside>
+          <article class="sp-card" data-brand="Molly Miller" data-cat="Corkscrews & openers" data-price="1299">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/molly-miller-winepop.jpg" alt="Molly Miller WinePop electric wine opener" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Molly Miller WinePop Electric Wine Opener</a>
+            <p class="sp-card-price">R 1 299</p>
+          </article>
+          <article class="sp-card" data-brand="Riedel" data-cat="Stemware" data-price="1295">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-sommelier-chablis.jpg" alt="Riedel Sommelier Chablis Chardonnay glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Sommelier Chablis, Chardonnay</a>
+            <p class="sp-card-price">R 1 295</p>
+          </article>
+          <article class="sp-card" data-brand="Coravin" data-cat="Pourers & aerators" data-price="1600">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/coravin-aerator.jpg" alt="Coravin aerator" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Coravin Aerator</a>
+            <p class="sp-card-price">R 1 600</p>
+          </article>
+          <article class="sp-card" data-brand="Zwiesel Glas" data-cat="Stemware" data-price="1199">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/zwiesel-vivid-senses-light.jpg" alt="Zwiesel Glas Vivid Senses Light wine glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Zwiesel Glas Vivid Senses Light 363ml, 6 Glasses</a>
+            <p class="sp-card-price">R 1 199</p>
+          </article>
+          <article class="sp-card" data-brand="L’Atelier du Vin" data-cat="Pourers & aerators" data-price="595">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/latelier-verseur-feuille.jpg" alt="L’Atelier du Vin Verseur Feuille aerating pourer" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">L’Atelier du Vin Verseur Feuille Aerating Pourer</a>
+            <p class="sp-card-price">R 595</p>
+          </article>
       </div>
     </div>
 
-    <section class="container" style="padding-bottom:var(--section)">
-      <div class="active-filters" data-active></div>
-      <div class="grid" data-grid data-cols="4"></div>
-      <div class="load-more" data-load-more><p data-lm-text></p><button class="btn btn--outline">Load more</button></div>
-    </section>
-
-    <section class="panel panel--stone">
-      <div class="panel__media"><img src="assets/img/climatecontrol4.jpg" alt="Glass-fronted wine room with climate control" loading="lazy"></div>
-      <div class="panel__body reveal">
-        <h2 class="h2">Planning a full cellar?</h2>
-        <p>When a cabinet isn&rsquo;t enough, our design team plans complete climate-controlled cellars, from the cooling unit to the glazing and insulation, in Cape Town and Johannesburg.</p>
-        <a class="btn btn--outline" href="#">Explore wine cellars</a>
+    <!-- Planning a full cellar? -->
+    <section class="sp-split sp-split--alt cl-cellar">
+      <div class="sp-split-media"><img src="assets/shop/full-cellar.jpg" alt="A glass-fronted, climate-controlled wine cellar built into a home" loading="lazy"></div>
+      <div class="sp-split-text">
+        <h2 class="sp-h2">Planning a full cellar?</h2>
+        <p>When a cabinet isn’t enough, our design team plans complete climate-controlled cellars, from the cooling unit to the glazing and insulation, in Cape Town and Johannesburg.</p>
+        <div class="sp-btns"><span class="sp-btn sp-btn--outline soon" role="link" aria-disabled="true" tabindex="0">Explore wine cellars</span></div>
       </div>
     </section>
-  </div>
+  </main>
 
-  <section data-coll-soon hidden></section>
 
-  <aside class="drawer drawer--right" id="drawer-filters" aria-label="Filters" aria-hidden="true">
-    <div class="drawer__head"><span class="drawer__title">Filter</span><button class="icon-btn" data-close aria-label="Close filters"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
-    <div class="drawer__body" data-filters></div>
-    <div class="drawer__foot"><button class="btn btn--block" data-apply-filters>View results</button></div>
+  <!-- Filter drawer -->
+  <aside class="drawer" id="filter-drawer" role="dialog" aria-modal="true" aria-labelledby="filter-title">
+    <div class="drawer-head"><h2 id="filter-title">Filter</h2>
+      <button class="drawer-close" type="button" aria-label="Close filters" data-drawer-close><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5.5 5.5l13 13M18.5 5.5l-13 13"/></svg></button></div>
+    <form class="drawer-body" id="filter-form">
+      <details class="filter-group" open><summary>Category <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul data-group="cat"></ul></details>
+      <details class="filter-group" open><summary>Brand <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary><ul data-group="brand"></ul></details>
+      <details class="filter-group" open><summary>Price <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+        <div class="filter-price">
+          <label>From (R)<input type="number" inputmode="numeric" min="0" name="min" placeholder="0"></label>
+          <label>To (R)<input type="number" inputmode="numeric" min="0" name="max" placeholder="4 000"></label>
+        </div>
+      </details>
+    </form>
+    <div class="drawer-foot filter-foot">
+      <button class="dbtn dbtn--outline" type="button" id="filter-clear">Clear all</button>
+      <button class="dbtn dbtn--solid" type="button" id="filter-apply" data-drawer-close>Show 9 products</button>
+    </div>
   </aside>
-</main>
+  <div id="site-footer"></div>
+  <script src="site.js"></script>
 
-<script src="assets/js/theme.js"></script>
+  <script>
+    (function () {
+      const grid = document.querySelector(".cl-grid");
+      const cards = Array.from(grid.querySelectorAll(".sp-card"));
+      const advice = grid.querySelector(".cl-advice");
+      const form = document.getElementById("filter-form");
+      const drawer = document.getElementById("filter-drawer");
+      const btn = document.querySelector(".cl-filter");
+      const apply = document.getElementById("filter-apply");
+      const countEl = document.querySelector(".cl-count");
+      const sortSel = document.getElementById("cl-sort-select");
+      const order = new Map(cards.map((c, i) => [c, i]));
+      const empty = document.createElement("p"); empty.className = "cl-empty"; empty.textContent = "No products match these filters."; empty.hidden = true;
+      grid.appendChild(empty);
+
+      // Build checkbox lists from the products on the page
+      ["cat", "brand"].forEach((g) => {
+        const vals = [...new Set(cards.map((c) => c.dataset[g]))].sort();
+        form.querySelector('[data-group="' + g + '"]').innerHTML = vals.map((v) =>
+          '<li><label class="filter-opt"><input type="checkbox" name="' + g + '" value="' + v + '"> ' + v + ' <span class="n"></span></label></li>').join("");
+      });
+
+      function state() {
+        const fd = new FormData(form);
+        return { cat: fd.getAll("cat"), brand: fd.getAll("brand"), min: parseInt(fd.get("min"), 10) || 0, max: parseInt(fd.get("max"), 10) || Infinity };
+      }
+      const match = (c, s, skip) =>
+        (skip === "cat" || !s.cat.length || s.cat.includes(c.dataset.cat)) &&
+        (skip === "brand" || !s.brand.length || s.brand.includes(c.dataset.brand)) &&
+        +c.dataset.price >= s.min && +c.dataset.price <= s.max;
+
+      function update() {
+        const s = state();
+        let n = 0;
+        cards.forEach((c) => { const ok = match(c, s); c.hidden = !ok; if (ok) n++; });
+        const filtered = s.cat.length || s.brand.length || s.min || s.max !== Infinity;
+        advice.hidden = !!filtered;
+        empty.hidden = n > 0;
+        countEl.textContent = n + (n === 1 ? " product" : " products");
+        apply.textContent = "Show " + n + (n === 1 ? " product" : " products");
+        // live counts per option
+        form.querySelectorAll(".filter-opt").forEach((lab) => {
+          const inp = lab.querySelector("input");
+          const k = cards.filter((c) => match(c, s, inp.name) && c.dataset[inp.name] === inp.value).length;
+          lab.querySelector(".n").textContent = k;
+          lab.classList.toggle("is-empty", k === 0 && !inp.checked);
+        });
+        const active = s.cat.length + s.brand.length + (s.min || s.max !== Infinity ? 1 : 0);
+        btn.classList.toggle("has-active", active > 0);
+        btn.querySelector(".cl-filter-n").textContent = active || "";
+      }
+
+      function sort() {
+        const v = sortSel.value;
+        const sorted = cards.slice().sort((a, b) =>
+          v === "asc" ? a.dataset.price - b.dataset.price : v === "desc" ? b.dataset.price - a.dataset.price : order.get(a) - order.get(b));
+        sorted.forEach((c) => grid.insertBefore(c, empty));
+        // keep the advice tile in its place (after the 4th product) when not sorting by price
+        const visible = sorted.filter((c) => !c.hidden);
+        if (visible[4]) grid.insertBefore(advice, visible[4]);
+      }
+
+      form.addEventListener("input", () => { update(); sort(); });
+      form.addEventListener("submit", (e) => e.preventDefault());
+      document.getElementById("filter-clear").addEventListener("click", () => { form.reset(); update(); sort(); });
+      sortSel.addEventListener("change", sort);
+      btn.addEventListener("click", () => { window.TWR_DRAWER.open(drawer, btn); btn.setAttribute("aria-expanded", "true"); });
+      document.addEventListener("click", (e) => { if (e.target.closest("[data-drawer-close]")) btn.setAttribute("aria-expanded", "false"); });
+      update();
+    })();
+  </script>
 </body>
 </html>

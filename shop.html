@@ -3,137 +3,147 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Shop | The Wine Room</title>
-  <meta name="description" content="Shop wine fridges, preservation systems, crystal stemware, decanters and wine gift sets from The Wine Room, Constantia. Wine and wine displays arriving soon.">
+  <title>Shop — The Wine Room</title>
+  <meta name="description" content="Wine fridges, climate control, crystal stemware, wine displays and accessories from The Wine Room.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Lato:wght@300;400&family=Playfair:ital,opsz,wght@0,5..1200,300;1,5..1200,300&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body data-page="shop">
+<body data-page="shop" data-nl-line="Sign up for new arrivals, special offers and the day our wine shop opens.">
+  <div id="site-header"></div>
 
-<main id="main">
-
-  <!-- HERO — text left, image right -->
-  <section class="shop-hero shop-hero--flip">
-    <div class="shop-hero__body reveal">
-      <p class="serif serif--xl">Everything for the love of wine</p>
-      <p>Wine fridges and climate control from the brands we import, crystal for the table and the bar, and the accessories that make every bottle better, all chosen by the team who design our cellars.</p>
-      <a class="btn" href="collection.html?c=appliances">Shop all</a>
-    </div>
-    <div class="shop-hero__media"><img src="assets/img/wine-experiences-5.jpg" alt="Red wine being poured into a crystal glass beside the bottle" style="object-position:center 42%"></div>
-  </section>
-
-  <!-- BESTSELLERS — product grid -->
-  <section class="section" style="padding-top:clamp(4.5rem,7.5vw,6.5rem)">
-    <div class="container">
-      <div class="sec-head">
-        <h2 class="h2">Bestsellers</h2>
-        <a class="link" href="collection.html?c=accessories">View all</a>
+  <main class="sp">
+    <!-- Split hero -->
+    <section class="sp-hero">
+      <div class="sp-hero-text">
+        <h1 class="sp-display">Everything for the love of wine</h1>
+        <p>Wine fridges and climate control from the brands we import, crystal for the table and the bar, and the accessories that make every bottle better, all chosen by the team who design our cellars.</p>
+        <a class="sp-btn sp-btn--solid" href="collection.html">Shop all</a>
       </div>
-      <div class="pgrid" data-featured></div>
-    </div>
-  </section>
-
-  <!-- MAIN COLLECTIONS — tall tiles, heading + button on hover (matches Wine experiences) -->
-  <section class="ctiles" aria-label="Shop collections">
-    <a class="ctile reveal" href="collection.html?c=appliances">
-      <img src="assets/img/appliances2.jpg" alt="" loading="lazy">
-      <span class="ctile__cap"><span class="h2">Appliances</span><span class="link link--light link--center">Shop now</span></span>
-    </a>
-    <a class="ctile reveal" data-delay="1" href="collection.html?c=accessories">
-      <img src="assets/img/accessories2.jpg" alt="" loading="lazy">
-      <span class="ctile__cap"><span class="h2">Accessories</span><span class="link link--light link--center">Shop now</span></span>
-    </a>
-    <a class="ctile reveal" data-delay="2" href="collection.html?c=climate-control">
-      <img src="assets/img/ctile-climate-control.jpg" alt="" loading="lazy">
-      <span class="ctile__cap"><span class="h2">Climate control</span><span class="link link--light link--center">Shop now</span></span>
-    </a>
-    <a class="ctile reveal" data-delay="3" href="collection.html?c=wine-displays">
-      <img src="assets/img/ctile-wine-displays.jpg" alt="" loading="lazy">
-      <span class="ctile__cap"><span class="h2">Wine displays</span><span class="link link--light link--center">Shop now</span></span>
-    </a>
-  </section>
-
-  <!-- OUR BRANDS — scattered logos (same as home) -->
-  <section class="section">
-    <div class="container center">
-      <h2 class="h2">Our brands</h2>
-      <p style="margin:1rem auto 0;max-width:46ch">The brands we import and look after, with local warranties and support.</p>
-      <div class="scatter">
-        <a href="#" aria-label="Coravin"><img class="brand-logo brand-logo--coravin" src="assets/logos/coravin-dark.png" alt="Coravin" loading="lazy"></a>
-        <a href="#" aria-label="Zwiesel Glas"><img class="brand-logo brand-logo--zwiesel" src="assets/logos/zwiesel-dark.png" alt="Zwiesel Glas" loading="lazy"></a>
-        <a href="#" aria-label="Zalto"><img class="brand-logo brand-logo--zalto" src="assets/logos/zalto-dark.png" alt="Zalto" loading="lazy"></a>
-        <a href="#" aria-label="Riedel"><img class="brand-logo brand-logo--riedel" src="assets/logos/riedel-dark.png" alt="Riedel" loading="lazy"></a>
+      <div class="sp-hero-media">
+        <img src="assets/shop/hero.jpg" alt="Red wine being poured into a glass beside a glass of white at a tasting table">
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FULL-WIDTH BANNER -->
-  <section class="banner banner--dark">
-    <img src="assets/img/appliances1.jpg" alt="Champagne stored in a glass-fronted wine cabinet" loading="lazy">
-    <div class="container banner__inner">
-      <div class="banner__text reveal">
-        <h2 class="h-display">The cellar at home</h2>
-        <p class="banner__p">Wine cabinets from EuroCave and Artevino that hold every bottle at a constant temperature and humidity, away from light and vibration.</p>
-        <a class="btn btn--outline-light" href="collection.html?c=wine-fridges">Shop wine fridges</a>
+    <!-- Bestsellers -->
+    <section class="sp-best">
+      <div class="sp-wrap">
+        <div class="sp-head">
+          <h2 class="sp-h2">Bestsellers</h2>
+          <a class="sp-viewall" href="collection.html">View all</a>
+        </div>
+        <div class="sp-grid">
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/coravin-timeless-three-plus.jpg" alt="Coravin Timeless Three+ preservation system" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Coravin Timeless Three+ Preservation System</a>
+            <p class="sp-card-price">R 7 195</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-sommelier-bordeaux-grand-cru.jpg" alt="Riedel Sommelier Bordeaux Grand Cru glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Sommelier Bordeaux Grand Cru</a>
+            <p class="sp-card-price">R 1 495</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/latelier-oeno-motion.jpg" alt="L’Atelier du Vin Oeno Motion lever corkscrew" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">L’Atelier du Vin Oeno Motion Wood &amp; Black Vertical Lever Corkscrew</a>
+            <p class="sp-card-price">R 3 995</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/coravin-sparkling-stoppers.jpg" alt="Two Coravin Sparkling stoppers" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Coravin Sparkling Stoppers, 2 Pack</a>
+            <p class="sp-card-price">R 2 249</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-extreme-champagne.jpg" alt="Riedel Extreme Champagne glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Extreme Champagne</a>
+            <p class="sp-card-price">R 949 – R 3 319</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/molly-miller-winepop.jpg" alt="Molly Miller WinePop electric wine opener" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Molly Miller WinePop Electric Wine Opener</a>
+            <p class="sp-card-price">R 1 299</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-sommelier-chablis.jpg" alt="Riedel Sommelier Chablis Chardonnay glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Sommelier Chablis, Chardonnay</a>
+            <p class="sp-card-price">R 1 295</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/coravin-aerator.jpg" alt="Coravin aerator" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Coravin Aerator</a>
+            <p class="sp-card-price">R 1 600</p>
+          </article>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- TESTIMONIAL (customer review) -->
-  <section class="quote">
-    <div class="container">
-      <blockquote>&ldquo;The showroom is a visual feast, with wine accessories and a stunning collection of wines that absolutely blew my mind. Whether you&rsquo;re a wine enthusiast or just appreciate well-crafted spaces, The Wine Room is a&nbsp;must&#8209;visit.&rdquo;</blockquote>
-    </div>
-  </section>
+    <!-- Category strip -->
+    <section class="sp-cats" aria-label="Shop by category">
+      <a class="sp-cat" href="collection.html"><img src="assets/shop/cat-appliances.jpg" alt="" loading="lazy"><span>Appliances<small class="sp-cat-cta" aria-hidden="true">Shop now</small></span></a>
+      <span class="sp-cat soon" role="link" aria-disabled="true" tabindex="0"><img src="assets/shop/cat-accessories.jpg" alt="" loading="lazy"><span>Accessories<small class="sp-cat-cta" aria-hidden="true">Shop now</small></span></span>
+      <span class="sp-cat soon" role="link" aria-disabled="true" tabindex="0"><img src="assets/home/shop-wine.jpg" alt="" loading="lazy"><span>Wine<small class="sp-cat-cta" aria-hidden="true">Shop now</small></span></span>
+      <span class="sp-cat soon" role="link" aria-disabled="true" tabindex="0"><img src="assets/shop/cat-displays.jpg" alt="" loading="lazy"><span>Wine displays<small class="sp-cat-cta" aria-hidden="true">Shop now</small></span></span>
+    </section>
 
-  <!-- SPLIT PANELS -->
-  <section class="panel">
-    <div class="panel__media"><img src="assets/img/crystal-pour.jpg" alt="Red wine poured into a crystal glass beside a glass of white" loading="lazy" style="object-position:center 30%"></div>
-    <div class="panel__body reveal">
-      <h2 class="h2">Crystal stemware</h2>
-      <p>The right glass changes everything. Our hand-blown and machine-made crystal is shaped to open up each style of wine, from a crisp Sauvignon Blanc to an aged Bordeaux blend, and finished fine enough for the table, light enough for every day.</p>
-      <a class="btn btn--outline" href="collection.html?c=wine-stemware">Shop stemware</a>
-    </div>
-  </section>
+    <!-- Our brands -->
+    <section class="sp-brands">
+      <h2 class="sp-h2">Our brands</h2>
+      <p>The brands we import and look after, with local warranties and support.</p>
+      <ul>
+        <li><img src="assets/brands/1.png" alt="Coravin"></li>
+        <li><img src="assets/brands/2.png" alt="Zwiesel Glas"></li>
+        <li><img src="assets/brands/3.png" alt="Zalto"></li>
+        <li><img src="assets/brands/4.png" alt="Riedel"></li>
+      </ul>
+    </section>
 
-  <section class="panel panel--flip panel--stone">
-    <div class="panel__media"><img src="assets/img/modular3.jpg" alt="Illuminated wall of wine on display pegs" loading="lazy"></div>
-    <div class="panel__body reveal">
-      <h2 class="h2">Wine displays</h2>
-      <p>Ready-to-install wine pegs and made-to-order racking for your cellar, kitchen or restaurant, in stainless steel, brass and crafted oak. The full range arrives online in February.</p>
-      <a class="btn btn--outline" href="collection.html?c=wine-displays">Preview the range</a>
-    </div>
-  </section>
-
-  <section class="panel">
-    <div class="panel__media"><img src="assets/img/wine-experiences-9.jpg" alt="Our team member presenting a bottle" loading="lazy"></div>
-    <div class="panel__body reveal">
-      <h2 class="h2">Need some advice?</h2>
-      <p>Not sure which wine fridge suits your space, or which glass suits your favourite cultivar? Our team is happy to help, online or in our Constantia boutique.</p>
-      <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1.6rem">
-        <a class="btn" href="https://chat.whatsapp.com/K4YyiPBtMH00wcnxkJLRa4" target="_blank" rel="noopener">WhatsApp us</a>
-        <a class="btn btn--outline" href="mailto:sales@thewineroom.co.za">Email our team</a>
+    <!-- The cellar at home -->
+    <section class="sp-band">
+      <img src="assets/home/shop-appliances.jpg" alt="" loading="lazy">
+      <div class="sp-band-text">
+        <h2>The cellar at home</h2>
+        <p>Wine cabinets from EuroCave and Artevino that hold every bottle at a constant temperature and humidity, away from light and vibration.</p>
+        <a class="sp-btn sp-btn--light" href="collection.html">Shop wine fridges</a>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- NEWSLETTER -->
-  <section class="signup">
-    <div class="container">
-      <p class="serif serif--lg">Sign up for new arrivals, special offers and the day our wine shop opens.</p>
-      <form class="signup__form" data-fake="Thank you. You&rsquo;re on the list.">
-        <input type="text" placeholder="Name" aria-label="Name" autocomplete="name">
-        <input type="email" required placeholder="Email address" aria-label="Email address" autocomplete="email">
-        <button class="btn" type="submit">Subscribe</button>
-      </form>
-      <p class="signup__fine">By subscribing, you agree to receive marketing communications from The Wine Room.</p>
-    </div>
-  </section>
+    <!-- Review -->
+    <section class="sp-review">
+      <p>“The showroom is a visual feast, with wine accessories and a stunning collection of wines that absolutely blew my mind. Whether you’re a wine enthusiast or just appreciate well-crafted spaces, The Wine Room is a must-visit.”</p>
+    </section>
 
-</main>
+    <!-- Splits -->
+    <section class="sp-split">
+      <div class="sp-split-media"><img src="assets/shop/hero.jpg" alt="Red wine being poured into a glass at a tasting table" loading="lazy"></div>
+      <div class="sp-split-text">
+        <h2 class="sp-h2">Crystal stemware</h2>
+        <p>The right glass changes everything. Our hand-blown and machine-made crystal is shaped to open up each style of wine, from a crisp Sauvignon Blanc to an aged Bordeaux blend, and finished fine enough for the table, light enough for every day.</p>
+        <div class="sp-btns"><span class="sp-btn sp-btn--outline soon" role="link" aria-disabled="true" tabindex="0">Shop stemware</span></div>
+      </div>
+    </section>
+    <section class="sp-split sp-split--reverse sp-split--alt">
+      <div class="sp-split-media"><img src="assets/shop/displays.jpg" alt="Bottles displayed on wine pegs along a dark timber wall beside a glass cellar" loading="lazy"></div>
+      <div class="sp-split-text">
+        <h2 class="sp-h2">Wine displays</h2>
+        <p>Ready-to-install wine pegs and made-to-order racking for your cellar, kitchen or restaurant, in stainless steel, brass and crafted oak. The full range arrives online in February.</p>
+        <div class="sp-btns"><span class="sp-btn sp-btn--outline soon" role="link" aria-disabled="true" tabindex="0">Preview the range</span></div>
+      </div>
+    </section>
+    <section class="sp-split">
+      <div class="sp-split-media"><img src="assets/shop/advice.jpg" alt="Our sommelier showing a guest a bottle of wine at the wine wall" loading="lazy"></div>
+      <div class="sp-split-text">
+        <h2 class="sp-h2">Need some advice?</h2>
+        <p>Not sure which wine fridge suits your space, or which glass suits your favourite cultivar? Our team is happy to help, online or in our Constantia boutique.</p>
+        <div class="sp-btns">
+          <a class="sp-btn sp-btn--solid" href="https://chat.whatsapp.com/K4YyiPBtMH00wcnxkJLRa4" target="_blank" rel="noopener">WhatsApp us</a>
+          <a class="sp-btn sp-btn--outline" href="mailto:shop@thewineroom.co.za">Email our team</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-<script src="assets/js/theme.js"></script>
+  <div id="site-footer"></div>
+  <script src="site.js"></script>
 </body>
 </html>

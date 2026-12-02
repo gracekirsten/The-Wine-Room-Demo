@@ -3,94 +3,196 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Product | The Wine Room</title>
+  <title>Molly Miller WinePop Electric Wine Opener — The Wine Room</title>
+  <meta name="description" content="Molly Miller WinePop Electric Wine Opener from The Wine Room.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,400&family=Jost:wght@300;400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/theme.css">
+  <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400&family=Lato:wght@300;400&family=Playfair:ital,opsz,wght@0,5..1200,300;1,5..1200,300&family=Cormorant+Garamond:ital,wght@0,400;1,400&family=Nunito+Sans:opsz,wght@6..12,300;6..12,400;6..12,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body data-page="product">
+<body data-page="shop" data-nl-line="Sign up for new arrivals, special offers and the day our wine shop opens.">
+  <div id="site-header"></div>
 
-<main id="main">
-  <div class="container"><nav class="crumbs" aria-label="Breadcrumb" data-crumbs></nav></div>
+  <main class="sp pd">
+    <div class="pd-wrap">
+      <nav aria-label="Breadcrumb">
+        <ol class="pd-crumbs">
+          <li><a href="shop.html">Shop</a></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Accessories</span></li>
+          <li><span class="soon" role="link" aria-disabled="true" tabindex="0">Corkscrews &amp; openers</span></li>
+          <li><span aria-current="page">Molly Miller WinePop Electric Wine Opener</span></li>
+        </ol>
+      </nav>
 
-  <!-- PRODUCT -->
-  <section class="container pd">
-    <div class="pd__gallery">
-      <div class="pd__main" data-pd-main>
-        <div class="pd__track" data-pd-track></div>
-        <button class="pd__arrow pd__arrow--prev" data-pd-prev aria-label="Previous image"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
-        <button class="pd__arrow pd__arrow--next" data-pd-next aria-label="Next image"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
-        <button class="pd__expand" data-pd-expand aria-label="View larger"><svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7"/></svg></button>
-      </div>
-      <div class="pd__thumbs" data-pd-thumbs></div>
-    </div>
+      <div class="pd-main">
+        <!-- Gallery -->
+        <div class="pd-gallery">
+          <div class="pd-stage">
+            <img id="pd-image" src="assets/products/molly-miller-winepop.jpg" alt="Molly Miller WinePop electric wine opener beside its green gift box">
+            <button class="pd-icon pd-zoom" type="button" aria-label="View full screen">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 5h5v5M10 19H5v-5M19 5l-6 6M5 19l6-6"/></svg>
+            </button>
+            <button class="pd-icon pd-prev" type="button" aria-label="Previous image">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 6l-6 6 6 6"/></svg>
+            </button>
+            <button class="pd-icon pd-next" type="button" aria-label="Next image">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 6l6 6-6 6"/></svg>
+            </button>
+          </div>
+          <div class="pd-thumbs" aria-label="Product images">
+            <button type="button" aria-current="true" data-src="assets/products/molly-miller-winepop.jpg" data-alt="Molly Miller WinePop electric wine opener beside its green gift box"><img src="assets/products/molly-miller-winepop.jpg" alt=""><span class="visually-hidden">Image 1</span></button>
+            <button type="button" aria-current="false" data-src="assets/exp/tastings.jpg" data-alt="Guests raising glasses of wine over a tasting platter"><img src="assets/exp/tastings.jpg" alt=""><span class="visually-hidden">Image 2</span></button>
+            <button type="button" aria-current="false" data-src="assets/home/insta6.jpg" data-alt="Gift boxes and accessories on display in The Wine Room boutique"><img src="assets/home/insta6.jpg" alt=""><span class="visually-hidden">Image 3</span></button>
+          </div>
+        </div>
 
-    <div class="pd__info">
-      <div class="pd__titlerow">
-        <h1 class="h2" data-ptitle></h1>
-        <div class="pd__icons">
-          <button class="pd__icon" data-wish-pdp aria-label="Save to wishlist"></button>
-          <button class="pd__icon" data-share aria-label="Share"><svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></button>
+        <!-- Info -->
+        <div class="pd-info">
+          <div class="pd-title-row">
+            <h1 class="pd-title">Molly Miller WinePop Electric Wine Opener</h1>
+            <div class="pd-actions">
+              <button class="pd-act" type="button" aria-label="Add to wishlist" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.5s-7-4.3-7-9.3A3.9 3.9 0 0 1 12 8a3.9 3.9 0 0 1 7 2.2c0 5-7 9.3-7 9.3z"/></svg>
+              </button>
+              <button class="pd-act" type="button" aria-label="Share">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="17.5" cy="6" r="2"/><circle cx="6.5" cy="12" r="2"/><circle cx="17.5" cy="18" r="2"/><path d="M8.3 11l7.4-4M8.3 13l7.4 4"/></svg>
+              </button>
+            </div>
+          </div>
+          <p class="pd-sub">Molly Miller, corkscrews &amp; openers</p>
+          <p class="pd-price">R 1 299</p>
+
+          <div class="pd-buy" id="pd-buy">
+            <div class="pd-qty">
+              <button type="button" data-step="down" aria-label="Decrease quantity">&minus;</button>
+              <input type="number" value="1" min="1" aria-label="Quantity">
+              <button type="button" data-step="up" aria-label="Increase quantity">+</button>
+            </div>
+            <button class="sp-btn sp-btn--solid pd-add" type="button" data-pd-add>Add to cart</button>
+          </div>
+
+          <div class="pd-acc">
+            <details open>
+              <summary>Description <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+              <div class="pd-acc-body"><p>[Product description from Shopify: what makes this piece special, how it is made and how to care for it.]</p></div>
+            </details>
+            <details>
+              <summary>Specifications <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+              <div class="pd-acc-body">
+                <table class="pd-spec">
+                  <tr><th>Brand</th><td>Molly Miller</td></tr>
+                  <tr><th>Category</th><td>Corkscrews &amp; openers</td></tr>
+                  <tr><th>Power</th><td>[Rechargeable / battery]</td></tr>
+                  <tr><th>In the box</th><td>[Contents]</td></tr>
+                </table>
+              </div>
+            </details>
+            <details>
+              <summary>Delivery &amp; installation <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+              <div class="pd-acc-body"><p>[Delivery areas, lead times and installation details.]</p></div>
+            </details>
+            <details>
+              <summary>Need advice? <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></summary>
+              <div class="pd-acc-body">
+                <p>Not sure which wine fridge suits your space, or which glass suits your favourite cultivar? Our team is happy to help, online or in our Constantia boutique.</p>
+                <p class="pd-acc-links"><a href="https://chat.whatsapp.com/K4YyiPBtMH00wcnxkJLRa4" target="_blank" rel="noopener">WhatsApp us</a><a href="mailto:shop@thewineroom.co.za">Email our team</a></p>
+              </div>
+            </details>
+          </div>
         </div>
       </div>
-      <p class="pd__sub" data-pshort></p>
-      <p class="pd__price" data-pprice></p>
-      <div data-options></div>
-      <div class="pd__buy">
-        <div class="qty qty--lg"><button data-qd="-1" aria-label="Decrease quantity">&minus;</button><input data-qty value="1" inputmode="numeric" aria-label="Quantity"><button data-qd="1" aria-label="Increase quantity">+</button></div>
-        <button class="btn" data-atc>Add to cart</button>
+    </div>
+
+    <!-- You may also like -->
+    <section class="pd-related">
+      <div class="pd-wrap">
+        <h2 class="sp-h2">You may also like</h2>
+        <div class="sp-grid">
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/latelier-oeno-motion.jpg" alt="L’Atelier du Vin Oeno Motion lever corkscrew" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">L’Atelier du Vin Oeno Motion Wood &amp; Black Vertical Lever Corkscrew</a>
+            <p class="sp-card-price">R 3 995</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-sommelier-bordeaux-grand-cru.jpg" alt="Riedel Sommelier Bordeaux Grand Cru glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Sommelier Bordeaux Grand Cru</a>
+            <p class="sp-card-price">R 1 495</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/coravin-sparkling-stoppers.jpg" alt="Two Coravin Sparkling stoppers" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Coravin Sparkling Stoppers, 2 Pack</a>
+            <p class="sp-card-price">R 2 249</p>
+          </article>
+          <article class="sp-card">
+            <div class="sp-card-top"><a class="sp-card-media" href="product.html"><img src="assets/products/riedel-extreme-champagne.jpg" alt="Riedel Extreme Champagne glass" loading="lazy"></a><button class="sp-add" type="button" data-add>+ Add</button></div>
+            <a class="sp-card-name" href="product.html">Riedel Extreme Champagne</a>
+            <p class="sp-card-price">R 949 – R 3 319</p>
+          </article>
+        </div>
       </div>
+    </section>
 
-      <div class="pd__acc">
-        <details open>
-          <summary>Description<svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary>
-          <div class="pd__acc-body" data-pabout></div>
-        </details>
-        <details>
-          <summary>Specifications<svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary>
-          <div class="pd__acc-body"><dl class="specs-list" data-specs></dl></div>
-        </details>
-        <details>
-          <summary>Delivery &amp; installation<svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary>
-          <div class="pd__acc-body"><p>Delivery fees are calculated at checkout. Larger cabinets are delivered by our specialist installers, who place, level and commission the unit in Cape Town and Johannesburg.</p><p><a class="text-link" href="#">Terms and conditions</a></p></div>
-        </details>
-        <details>
-          <summary>Need advice?<svg viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></summary>
-          <div class="pd__acc-body"><p>Our team can help you choose the right size and fit for your space, online or in our Constantia boutique. <a class="text-link" href="https://chat.whatsapp.com/K4YyiPBtMH00wcnxkJLRa4" target="_blank" rel="noopener">WhatsApp us</a> or <a class="text-link" href="mailto:sales@thewineroom.co.za">email our team</a>.</p></div>
-        </details>
+    <!-- Sticky add-to-cart bar (appears once the main button scrolls away) -->
+    <div class="pd-sticky" aria-hidden="true">
+      <div class="pd-sticky-inner">
+        <img src="assets/products/molly-miller-winepop.jpg" alt="">
+        <div class="pd-sticky-text">
+          <p class="pd-sticky-name">Molly Miller WinePop Electric Wine Opener</p>
+          <p class="pd-sticky-price">R 1 299</p>
+        </div>
+        <button class="sp-btn sp-btn--solid" type="button" data-pd-add tabindex="-1">Add to cart</button>
       </div>
     </div>
-  </section>
+  </main>
 
-  <!-- YOU MAY ALSO LIKE -->
-  <section class="container pd-related">
-    <h2 class="h2">You may also like</h2>
-    <div class="pd-related__grid" data-related></div>
-  </section>
+  <div id="site-footer"></div>
+  <script src="site.js"></script>
+  <script>
+    (function () {
+      // Gallery: thumbs + arrows
+      const img = document.getElementById("pd-image");
+      const thumbs = Array.from(document.querySelectorAll(".pd-thumbs button"));
+      let i = 0;
+      function show(n) {
+        i = (n + thumbs.length) % thumbs.length;
+        thumbs.forEach((t, k) => t.setAttribute("aria-current", String(k === i)));
+        img.src = thumbs[i].dataset.src; img.alt = thumbs[i].dataset.alt;
+      }
+      thumbs.forEach((t, k) => t.addEventListener("click", () => show(k)));
+      document.querySelector(".pd-prev").addEventListener("click", () => show(i - 1));
+      document.querySelector(".pd-next").addEventListener("click", () => show(i + 1));
 
-  <!-- NEWSLETTER -->
-  <section class="signup">
-    <div class="container">
-      <p class="serif serif--lg">Sign up for new arrivals, special offers and the day our wine shop opens.</p>
-      <form class="signup__form" data-fake="Thank you. You&rsquo;re on the list.">
-        <input type="text" placeholder="Name" aria-label="Name" autocomplete="name">
-        <input type="email" required placeholder="Email address" aria-label="Email address" autocomplete="email">
-        <button class="btn" type="submit">Subscribe</button>
-      </form>
-      <p class="signup__fine">By subscribing, you agree to receive marketing communications from The Wine Room.</p>
-    </div>
-  </section>
+      // Quantity
+      const qty = document.querySelector(".pd-qty input");
+      document.querySelector(".pd-qty").addEventListener("click", (e) => {
+        const b = e.target.closest("button"); if (!b) return;
+        qty.value = Math.max(1, (parseInt(qty.value, 10) || 1) + (b.dataset.step === "up" ? 1 : -1));
+      });
 
-  <div class="sticky-atc" aria-hidden="true">
-    <div class="container sticky-atc__inner">
-      <img data-sticky-img src="" alt="">
-      <div class="sticky-atc__title"><strong data-sticky-title></strong><span data-sticky-price></span></div>
-      <button class="btn" data-sticky-add tabindex="-1">Add to cart</button>
-    </div>
-  </div>
-</main>
+      // Add to cart: shared cart drawer
+      document.querySelectorAll("[data-pd-add]").forEach((b) => b.addEventListener("click", () => {
+        window.TWR_CART.add({
+          name: document.querySelector(".pd-title").textContent.trim(),
+          price: 1299,
+          img: "assets/products/molly-miller-winepop.jpg",
+          qty: parseInt(qty.value, 10) || 1
+        }, b);
+      }));
 
-<script src="assets/js/theme.js"></script>
+      // Wishlist toggle
+      const wish = document.querySelector(".pd-act[aria-label='Add to wishlist']");
+      wish.addEventListener("click", () => wish.setAttribute("aria-pressed", String(wish.getAttribute("aria-pressed") !== "true")));
+
+      // Sticky bar
+      const bar = document.querySelector(".pd-sticky");
+      const buy = document.getElementById("pd-buy");
+      new IntersectionObserver(([e]) => {
+        const on = !e.isIntersecting && e.boundingClientRect.top < 0;
+        bar.classList.toggle("is-shown", on);
+        bar.setAttribute("aria-hidden", String(!on));
+        bar.querySelector("button").tabIndex = on ? 0 : -1;
+      }).observe(buy);
+    })();
+  </script>
 </body>
 </html>
